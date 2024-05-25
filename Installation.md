@@ -22,7 +22,7 @@ Before you begin, ensure you have met the following requirements:
 
 #### Running Locally Page (Running-Locally)
 
-markdown
+
 # Running Locally
 
 ## Steps to Run the Project
