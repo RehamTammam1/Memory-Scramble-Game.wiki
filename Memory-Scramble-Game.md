@@ -1,4 +1,3 @@
-Welcome to the Memory-Scramble-Game wiki!
 # Memory Scramble Game
 
 Welcome to the Memory Scramble Game Wiki! This Wiki contains detailed information about the Memory Scramble Game, including how to install, run, and contribute to the project.
